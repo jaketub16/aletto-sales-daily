@@ -118,5 +118,13 @@
   "covers": "Fri 6 Nov – Thu 12 Nov 2026 (New York days)",
   "summary": "33 booked · 10 showed · raw show 45% · delivery 7/10",
   "built": "2026-11-13 12:53"
+ },
+ {
+  "period": "monthly",
+  "label": "2026-11",
+  "path": "monthly/2026-11/",
+  "covers": "Nov 1–30, 2026 (New York days)",
+  "summary": "135 booked · 43 showed · raw show 47% · delivery 25/43",
+  "built": "2026-12-01 10:10"
  }
 ]
