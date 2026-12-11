@@ -1,6 +1,14 @@
 [
  {
   "period": "daily",
+  "label": "2026-12-11",
+  "path": "2026-12-11/",
+  "covers": "Thu 10 Dec 2026 (New York day)",
+  "summary": "4 booked · 1 showed · raw show 100% · delivery 0/1",
+  "built": "2026-12-11 07:52"
+ },
+ {
+  "period": "daily",
   "label": "2026-12-10",
   "path": "2026-12-10/",
   "covers": "Wed 9 Dec 2026 (New York day)",
