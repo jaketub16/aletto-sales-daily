@@ -1,6 +1,14 @@
 [
  {
   "period": "daily",
+  "label": "2026-12-22",
+  "path": "2026-12-22/",
+  "covers": "Mon 21 Dec 2026 (New York day)",
+  "summary": "5 booked · 1 showed · raw show 100% · delivery 1/1",
+  "built": "2026-12-22 07:52"
+ },
+ {
+  "period": "daily",
   "label": "2026-12-21",
   "path": "2026-12-21/",
   "covers": "Sat 19 – Sun 20 Dec 2026 (New York days)",
